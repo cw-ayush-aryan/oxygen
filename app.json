@@ -1,0 +1,10 @@
+{
+    "name": "oxygenNative",
+    "displayName": "oxygenNative",
+    "expo": {
+        "name": "oxygenNative",
+        "slug": "oxygenNative",
+        "version": "1.0.0",
+        "assetBundlePatterns": ["**/*"]
+    }
+}

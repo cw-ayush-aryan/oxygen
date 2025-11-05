@@ -1,0 +1,10 @@
+node_modules/*
+
+# Ignore tests
+packages/**/__tests__/*
+packages/**/fixtures/*
+packages/**/tests/*
+
+# Build products
+lib/
+coverage/

@@ -1,0 +1,27 @@
+{
+    "packages": [
+        "docs",
+        "packages/*"
+    ],
+    "version": "4.89.1",
+    "command": {
+        "bootstrap": {
+            "hoist": true,
+            "npmClientArgs": [
+                "--legacy-peer-deps"
+            ]
+        },
+        "publish": {
+            "ignoreChanges": [
+                "*.md",
+                "docs/**",
+                "**/stories/**",
+                "**/__tests__/**",
+                "**/test/**",
+                "packages/vscode-oxygen-intellisense/**",
+                "packages/zeplin-oxygen/**"
+            ],
+            "registry": "https://npmregistry-dev.cwsystem.in/"
+        }
+    }
+}

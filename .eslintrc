@@ -1,0 +1,38 @@
+{
+    "extends": ["airbnb", "next", "prettier", "prettier/react"],
+    "parser": "@babel/eslint-parser",
+    "parserOptions": {
+        "ecmaVersion": 6,
+        "sourceType": "module",
+        "ecmaFeatures": {
+            "jsx": true
+        }
+    },
+
+    "rules": {
+        "linebreak-style": 0,
+        "function-paren-newline": 0,
+        "react/jsx-filename-extension": [
+            1,
+            {
+                "extensions": [".js", ".jsx"]
+            }
+        ],
+        "react/jsx-no-bind": [
+            2,
+            {
+                "allowBind": true
+            }
+        ],
+        "react/jsx-indent": [0],
+        "react/require-default-props": 0,
+        "jsx-a11y/label-has-for": [
+            2,
+            {
+                "required": { "some": ["nesting", "id"] }
+            }
+        ],
+        "import/no-extraneous-dependencies": 0
+    },
+    "ignorePatterns": ["docs/**/*.js", "docs/**/*.jsx"]
+}

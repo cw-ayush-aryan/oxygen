@@ -1,0 +1,47 @@
+# root
+coverage/
+.vscode/**/*
+!.vscode/extensions.json
+!.vscode/launch.json
+.out/
+.out-mobility/
+.out-cartrade/
+.storybook/public/*.css
+.expo/
+.out-native/
+
+# common
+node_modules
+npm-debug.log
+debug.log
+lerna-debug.log
+package-lock.json
+
+# packages' build folder
+lib/
+!packages/vscode-oxygen-intellisense/lib/
+dist/
+
+# @oxygen/icons
+packages/icons/components
+
+# @oxygen/docs
+.next
+docs/out/
+docs/out-cartrade/
+docs/public/*.css
+
+# @oxygen/theme
+packages/theme/css
+packages/theme/meta
+
+# @oxygen/native
+packages/native/storyLoader.js
+packages/native/coverage/
+# @oxygen/zeplin-oxygen
+packages/zeplin-oxygen/public/*.css
+packages/zeplin-oxygen/meta
+
+# @oxygen/css-optimization
+packages/css-optimization/css
+packages/css-optimization/meta
